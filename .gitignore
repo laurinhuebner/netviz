@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Streamlit caches
+.streamlit/
+
+# Data output
+data/*
+!data/.gitkeep
+
+# Docker
+*.log

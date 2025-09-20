@@ -1,0 +1,18 @@
+Netviz Full Package
+===================
+
+Dieses Paket enthält:
+- Basisprojekt 'netviz' (Netzwerk-Topologie-Visualizer Light)
+  - app/app.py (Streamlit UI)
+  - app/requirements.txt
+  - docker-compose.yml
+  - README.md, .gitignore
+  - data/.gitkeep
+- Feature-Pack 'OUI + nmap' (integriert)
+  - data/oui_sample.csv (OUI-Beispiel)
+  - erweiterte app.py (mit OUI und optionalem nmap Portscan)
+  - feature README Inhalte wurden in README.md angehängt
+
+Hinweis:
+- Für Portscan mit nmap muss 'nmap' auf dem Host installiert sein.
+- Das Projekt ist für Deployment via Docker Compose oder lokal mittels 'streamlit run app/app.py' gedacht.
